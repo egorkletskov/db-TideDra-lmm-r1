@@ -16,7 +16,7 @@ packaging
 peft
 pynvml>=12.0.0
 qwen_vl_utils
-ray[default]==2.43.0
+ray[default]==2.57.0
 tensorboard
 torch
 torchvision
